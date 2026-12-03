@@ -6,6 +6,7 @@ Closed means absent from a complete feed on two different UTC days. Reappearing 
 |---|---|---|---|---|---|---|---|---|
 | Hermeus | Mechanical Design | Mechanical Engineering Intern  - Fall 2026 | Los Angeles, CA | closed | 2026-03-09 | 2026-09-04 | 2026-09-21 | <a href="https://jobs.lever.co/hermeus/6b6afa4a-b37d-4033-ac3b-e6501a951b98">View job</a> |
 | Hermeus | Manufacturing | Manufacturing Engineering Intern - Fall 2026 | Los Angeles, CA | closed | 2025-09-30 | 2026-09-04 | 2026-09-16 | <a href="https://jobs.lever.co/hermeus/a1f3aa29-72ea-4843-b2ea-801f3bef73ae">View job</a> |
+| Hermeus | Aerospace | Propulsion Component Engineering Intern - Spring 2027 | Los Angeles, CA | closed | 2026-08-31 | 2026-09-04 | 2026-12-01 | <a href="https://jobs.lever.co/hermeus/2cbb75f7-a040-47b2-a442-d9cc1faedb11">View job</a> |
 | Hermeus | Aerospace | Propulsion Engineer Intern - Fall 2026 | Los Angeles, CA | closed | 2026-03-04 | 2026-09-04 | 2026-09-21 | <a href="https://jobs.lever.co/hermeus/a949f158-6900-42e1-890d-fb3ec339c3d0">View job</a> |
 | General Matter | Mechanical Design | Summer 2027 Internship - Mechanical Engineering | South Bay, Los Angeles  | closed | Unknown | 2026-09-04 | 2026-11-05 | <a href="https://job-boards.greenhouse.io/generalmatter/jobs/5377107008">View job</a> |
 | General Matter | Mechanical Design | Summer 2027 Internship - Mechanical Engineering (HVAC)  | Los Angeles, CA | closed | Unknown | 2026-09-04 | 2026-11-10 | <a href="https://job-boards.greenhouse.io/generalmatter/jobs/5377104008">View job</a> |
