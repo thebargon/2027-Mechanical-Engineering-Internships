@@ -62,7 +62,7 @@ Personal application notes belong in the ignored `private/` folder or a separate
 Geographic scope: California and Indiana only, prioritized as Los Angeles/Orange County, the rest of California, then Indiana. Unspecified locations, generic remote roles, and unresolved multi-location postings are excluded.
 
 <!-- JOB_TABLE_START -->
-Last checked: **2026-12-08T01:18:06.995Z** · 11 failed sources. See [source health](data/sources.md) and [archive](ARCHIVE.md).
+Last checked: **2026-12-08T23:07:32.932Z** · 12 failed sources. See [source health](data/sources.md) and [archive](ARCHIVE.md).
 
 ### Confirmed 2027 in title
 
@@ -111,12 +111,13 @@ Last checked: **2026-12-08T01:18:06.995Z** · 11 failed sources. See [source hea
 
 | Company | Discipline | Position | Location | Status | Posted | First found | Last verified | Link |
 |---|---|---|---|---|---|---|---|---|
-| IMEG | Mechanical Design | Mechanical Engineering Intern &#124; Anaheim, CA | Anaheim, CA | open | Unknown | 2026-09-22 | 2026-12-08 | <a href="https://imeg.wd1.myworkdayjobs.com/en-US/Imeg_Careers/job/Anaheim-CA/Mechanical-Engineering-Intern---Anaheim--CA_R-16751">View job</a> |
+| IMEG | Mechanical Design | Mechanical Engineering Intern &#124; Anaheim, CA | Anaheim, CA | Needs verification | Unknown | 2026-09-22 | 2026-12-08 | <a href="https://imeg.wd1.myworkdayjobs.com/en-US/Imeg_Careers/job/Anaheim-CA/Mechanical-Engineering-Intern---Anaheim--CA_R-16751">View job</a> |
 | Blue Origin | Mechanical Design | Mechanical Engineering Co-Op (Fixed Term) | Los Angeles, CA | Needs verification | Unknown | 2026-09-10 | 2026-11-03 | <a href="https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Los-Angeles-CA/Mechanical-Engineering-Co-Op--Fixed-Term-_R71542">View job</a> |
 | Rivian | Automotive | Engineering Intern - Powertrain Testing | Tustin, California | Needs verification | Unknown | 2026-09-24 | 2026-10-04 | <a href="https://careers.rivian.com/jobs/33872">View job</a> |
 | Etched | Mechanical Design | Mechanical / Thermal Intern | San Jose | open | Unknown | 2026-10-06 | 2026-12-08 | <a href="https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229">View job</a> |
 | Intuitive Surgical | Mechanical Design | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA, United States | open | Unknown | 2026-09-05 | 2026-12-08 | <a href="https://jobs.smartrecruiters.com/Intuitive/744000147092239">View job</a> |
 | Intuitive Surgical | Mechanical Design | Mechanical Engineering Intern | Sunnyvale, CA, United States | open | Unknown | 2026-09-05 | 2026-12-08 | <a href="https://jobs.smartrecruiters.com/Intuitive/744000147091674">View job</a> |
+| Intuitive Surgical | Mechanical Design | Mechanical Engineering Intern – Intuitive Foundation | Sunnyvale, CA, United States | open | Unknown | 2026-12-08 | 2026-12-08 | <a href="https://jobs.smartrecruiters.com/Intuitive/744000166040699">View job</a> |
 | IMEG | Mechanical Design | Mechanical Engineering Intern &#124; San Francisco, CA | San Francisco, CA | Needs verification | Unknown | 2026-11-03 | 2026-11-17 | <a href="https://imeg.wd1.myworkdayjobs.com/en-US/Imeg_Careers/job/San-Francisco-CA/Mechanical-Engineering-Intern---Ontario--CA_R-16414">View job</a> |
 | IMEG | Mechanical Design | Mechanical Engineering Intern &#124; Ontario, CA | Ontario, California | Needs verification | Unknown | 2026-09-15 | 2026-11-02 | <a href="https://imeg.wd1.myworkdayjobs.com/en-US/Imeg_Careers/job/Ontario-California/Mechanical-Engineering-Intern---Ontario--CA_R-16414">View job</a> |
 | Bosch | Robotics Controls | Robotics Research Intern | Sunnyvale, CA, United States | open | Unknown | 2026-10-12 | 2026-12-08 | <a href="https://jobs.smartrecruiters.com/BoschGroup/744000154911489">View job</a> |
