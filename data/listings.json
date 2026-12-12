@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T05:19:58.340Z",
+  "updatedAt": "2026-12-12T05:07:58.947Z",
   "jobs": [
     {
       "companyName": "Hermeus",
@@ -94,14 +94,14 @@
       "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
       "source": "Lever",
       "postedAt": "2026-09-02T00:50:49.999Z",
-      "ageDays": 100,
+      "ageDays": 101,
       "category": "aerospace",
       "score": 0,
       "id": "[\"Hermeus\",\"Lever\",\"https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878\",\"Structures Engineering Intern - Spring/Summer/Fall 2027\",\"Los Angeles, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-04T23:35:23.488Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -121,8 +121,8 @@
       "id": "[\"Anduril\",\"Greenhouse\",\"https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007\",\"2027 Manufacturing Engineer Intern\",\"Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Seattle, Washington, United States\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-04T23:40:29.290Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -142,8 +142,8 @@
       "id": "[\"Anduril\",\"Greenhouse\",\"https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007\",\"2027 Mechanical Engineer Intern\",\"Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-04T23:40:29.290Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -164,7 +164,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-09-04T23:55:37.597Z",
       "lastSeenAt": "2026-09-08T16:01:07.954Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -184,8 +184,8 @@
       "id": "[\"General Matter\",\"Greenhouse\",\"https://job-boards.greenhouse.io/generalmatter/jobs/5376060008\",\"Summer 2027 Internship - Manufacturing Engineering\",\"Los Angeles, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-04T23:55:37.597Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -268,8 +268,8 @@
       "id": "[\"NVIDIA\",\"Workday\",\"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496\",\"NVIDIA 2027 Internships: Autonomous Vehicles and Robotics\",\"US, CA, Santa Clara\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-05T00:19:36.240Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -290,7 +290,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-05T00:19:36.240Z",
       "lastSeenAt": "2026-09-11T15:51:56.160Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -311,7 +311,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-05T00:19:36.240Z",
       "lastSeenAt": "2026-12-08T23:07:32.932Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -332,7 +332,7 @@
       "term": "other",
       "firstSeenAt": "2026-09-05T00:19:36.240Z",
       "lastSeenAt": "2026-10-26T18:17:18.816Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -352,8 +352,8 @@
       "id": "[\"Intuitive Surgical\",\"SmartRecruiters\",\"https://jobs.smartrecruiters.com/Intuitive/744000147091674\",\"Mechanical Engineering Intern\",\"Sunnyvale, CA, United States\"]",
       "term": "unspecified",
       "firstSeenAt": "2026-09-05T00:19:36.240Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -373,8 +373,8 @@
       "id": "[\"Intuitive Surgical\",\"SmartRecruiters\",\"https://jobs.smartrecruiters.com/Intuitive/744000147092239\",\"Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors)\",\"Sunnyvale, CA, United States\"]",
       "term": "unspecified",
       "firstSeenAt": "2026-09-05T00:19:36.240Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -388,14 +388,14 @@
       "url": "https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06",
       "source": "Lever",
       "postedAt": "2026-09-02T14:59:45.814Z",
-      "ageDays": 100,
+      "ageDays": 101,
       "category": "manufacturing",
       "score": 2,
       "id": "[\"Hermeus\",\"Lever\",\"https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06\",\"Manufacturing Engineering Intern - Spring/Summer/Fall 2027\",\"Los Angeles, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-09T15:55:34.731Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -458,7 +458,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-09T15:55:34.731Z",
       "lastSeenAt": "2026-09-09T15:55:34.731Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -479,7 +479,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-09-10T15:51:26.829Z",
       "lastSeenAt": "2026-11-03T19:06:33.278Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -520,8 +520,8 @@
       "id": "[\"Rocket Lab\",\"Greenhouse\",\"https://job-boards.greenhouse.io/rocketlab/jobs/7984600003\",\"Additive Manufacturing Intern Summer 2027\",\"Long Beach, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-10T15:51:26.829Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -646,8 +646,8 @@
       "id": "[\"Rocket Lab\",\"Greenhouse\",\"https://job-boards.greenhouse.io/rocketlab/jobs/7991448003\",\"Mechanical Engineering Intern Summer 2027\",\"Long Beach, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-14T17:40:51.070Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -668,7 +668,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-09-15T16:14:03.068Z",
       "lastSeenAt": "2026-09-21T17:52:19.635Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -689,7 +689,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-09-15T16:14:03.068Z",
       "lastSeenAt": "2026-11-02T21:29:16.667Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -730,8 +730,8 @@
       "id": "[\"Rocket Lab\",\"Greenhouse\",\"https://job-boards.greenhouse.io/rocketlab/jobs/7984943003\",\"Manufacturing Engineering Intern Spring 2027\",\"Long Beach, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-17T16:16:04.190Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -751,8 +751,8 @@
       "id": "[\"Rocket Lab\",\"Greenhouse\",\"https://job-boards.greenhouse.io/rocketlab/jobs/7984564003\",\"Manufacturing Engineering Intern Summer 2027\",\"Long Beach, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-17T16:16:04.190Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -793,8 +793,8 @@
       "id": "[\"Rocket Lab\",\"Greenhouse\",\"https://job-boards.greenhouse.io/rocketlab/jobs/7986820003\",\"Propulsion Analyst Intern Summer 2027\",\"Long Beach, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-09-17T16:16:04.190Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -899,7 +899,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-09-22T16:17:09.231Z",
       "lastSeenAt": "2026-12-08T01:18:06.995Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -920,7 +920,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-23T16:06:46.851Z",
       "lastSeenAt": "2026-09-25T16:31:49.505Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -941,7 +941,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-09-24T16:31:16.402Z",
       "lastSeenAt": "2026-10-04T16:30:42.488Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -962,7 +962,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-28T19:16:43.182Z",
       "lastSeenAt": "2026-09-30T17:38:12.707Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -983,7 +983,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-30T17:38:12.707Z",
       "lastSeenAt": "2026-11-10T19:20:58.480Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1004,7 +1004,7 @@
       "term": "2027",
       "firstSeenAt": "2026-09-30T17:38:12.707Z",
       "lastSeenAt": "2026-09-30T17:38:12.707Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1025,7 +1025,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-06T17:56:13.856Z",
       "lastSeenAt": "2026-11-29T20:00:35.430Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1045,8 +1045,8 @@
       "id": "[\"Etched\",\"Ashby\",\"https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229\",\"Mechanical / Thermal Intern\",\"San Jose\"]",
       "term": "unspecified",
       "firstSeenAt": "2026-10-06T17:56:13.856Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1067,7 +1067,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-07T18:27:57.146Z",
       "lastSeenAt": "2026-10-08T18:28:11.708Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1088,7 +1088,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-08T18:28:11.708Z",
       "lastSeenAt": "2026-10-12T20:56:48.460Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1108,8 +1108,8 @@
       "id": "[\"Applied Materials\",\"Workday\",\"https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Mechanical-Engineer---BS-MS-Degree---Santa-Clara-_R2629426\",\"2027 Summer Intern - Mechanical Engineer - BS/MS Degree, (Santa Clara)\",\"Santa Clara,CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-10-10T17:01:40.776Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1129,8 +1129,8 @@
       "id": "[\"Applied Materials\",\"Workday\",\"https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Mechanical-Engineer---PhD---Santa-Clara-_R2629427\",\"2027 Summer Intern - Mechanical Engineer - PhD, (Santa Clara)\",\"Santa Clara,CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-10-10T17:01:40.776Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1151,7 +1151,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-11T17:24:16.467Z",
       "lastSeenAt": "2026-11-10T19:20:58.480Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1172,7 +1172,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-12T20:56:48.460Z",
       "lastSeenAt": "2026-10-14T16:32:12.441Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1192,8 +1192,8 @@
       "id": "[\"Bosch\",\"SmartRecruiters\",\"https://jobs.smartrecruiters.com/BoschGroup/744000154911489\",\"Robotics Research Intern\",\"Sunnyvale, CA, United States\"]",
       "term": "unspecified",
       "firstSeenAt": "2026-10-12T20:56:48.460Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1256,7 +1256,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-26T18:17:18.816Z",
       "lastSeenAt": "2026-11-10T19:20:58.480Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1277,7 +1277,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-26T18:17:18.816Z",
       "lastSeenAt": "2026-10-30T17:45:19.532Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1319,7 +1319,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-30T17:45:19.532Z",
       "lastSeenAt": "2026-11-08T17:41:52.575Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1340,7 +1340,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-30T17:45:19.532Z",
       "lastSeenAt": "2026-11-02T21:29:16.667Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1361,7 +1361,7 @@
       "term": "2027",
       "firstSeenAt": "2026-10-30T17:45:19.532Z",
       "lastSeenAt": "2026-11-22T19:06:48.457Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1381,8 +1381,8 @@
       "id": "[\"NVIDIA\",\"Workday\",\"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799\",\"VLSI CAD Timing Intern, Applied AI - Summer 2027\",\"US, CA, Santa Clara\"]",
       "term": "2027",
       "firstSeenAt": "2026-10-30T17:45:19.532Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1396,14 +1396,14 @@
       "url": "https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86",
       "source": "Lever",
       "postedAt": "2026-07-23T23:21:38.983Z",
-      "ageDays": 140,
+      "ageDays": 141,
       "category": "aerospace",
       "score": 0,
       "id": "[\"Hermeus\",\"Lever\",\"https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86\",\"Propulsion Engineering Intern - Spring/Fall 2027\",\"Los Angeles, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-10-30T17:45:19.532Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1423,8 +1423,8 @@
       "id": "[\"Anduril\",\"Greenhouse\",\"https://boards.greenhouse.io/andurilindustries/jobs/5280611007?gh_jid=5280611007\",\"Fall 2027 Manufacturing Engineer Co-op\",\"Ashville, Ohio, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States\"]",
       "term": "2027",
       "firstSeenAt": "2026-10-31T16:53:22.941Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1444,8 +1444,8 @@
       "id": "[\"Applied Materials\",\"Workday\",\"https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Summer-2027-Mechanical-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627737\",\"Summer 2027 Mechanical Engineer Intern- Bachelor's/Master's (Santa Clara, CA)\",\"Santa Clara,CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-10-31T16:53:22.941Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1466,7 +1466,7 @@
       "term": "unspecified",
       "firstSeenAt": "2026-11-03T19:06:33.278Z",
       "lastSeenAt": "2026-11-17T20:30:53.494Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1487,7 +1487,7 @@
       "term": "2027",
       "firstSeenAt": "2026-11-06T18:58:29.230Z",
       "lastSeenAt": "2026-11-10T19:20:58.480Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1529,7 +1529,7 @@
       "term": "2027",
       "firstSeenAt": "2026-11-20T19:40:59.927Z",
       "lastSeenAt": "2026-11-23T23:25:32.425Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "unverified",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1549,8 +1549,8 @@
       "id": "[\"NVIDIA\",\"Workday\",\"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1\",\"Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027\",\"US, CA, Santa Clara\"]",
       "term": "2027",
       "firstSeenAt": "2026-11-20T19:40:59.927Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1564,14 +1564,14 @@
       "url": "https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60",
       "source": "Lever",
       "postedAt": "2026-08-31T15:21:07.823Z",
-      "ageDays": 102,
+      "ageDays": 103,
       "category": "mechanical_design",
       "score": 5,
       "id": "[\"Hermeus\",\"Lever\",\"https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60\",\"Mechanical Engineering Intern  - Fall 2027\",\"Los Angeles, CA\"]",
       "term": "2027",
       "firstSeenAt": "2026-11-20T19:40:59.927Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1612,8 +1612,8 @@
       "id": "[\"Intuitive Surgical\",\"SmartRecruiters\",\"https://jobs.smartrecruiters.com/Intuitive/744000166040699\",\"Mechanical Engineering Intern – Intuitive Foundation\",\"Sunnyvale, CA, United States\"]",
       "term": "unspecified",
       "firstSeenAt": "2026-12-08T23:07:32.932Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1633,8 +1633,8 @@
       "id": "[\"RTX\",\"Workday\",\"https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-CARLSBAD-582--2752-Loker-Ave-W--LOKER/Mechanical-Engineering-Intern--Summer-2027-_01894191\",\"Mechanical Engineering Intern (Summer 2027)\",\"US-CA-CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER\"]",
       "term": "2027",
       "firstSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastSeenAt": "2026-12-11T05:19:58.340Z",
-      "lastCheckedAt": "2026-12-11T05:19:58.340Z",
+      "lastSeenAt": "2026-12-12T05:07:58.947Z",
+      "lastCheckedAt": "2026-12-12T05:07:58.947Z",
       "status": "open",
       "missingChecks": 0,
       "lastMissingDate": null,
@@ -1645,7 +1645,7 @@
     {
       "company": "3M",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -1653,7 +1653,7 @@
     {
       "company": "Abbott",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:19:58.339Z",
+      "checkedAt": "2026-12-12T05:07:58.946Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1661,7 +1661,7 @@
     {
       "company": "AeroVironment",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1669,7 +1669,7 @@
     {
       "company": "Agility Robotics",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1677,7 +1677,7 @@
     {
       "company": "Air Products",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:18:25.303Z",
+      "checkedAt": "2026-12-12T05:06:56.045Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1685,7 +1685,7 @@
     {
       "company": "AMD",
       "source": "iCIMS Careers API",
-      "checkedAt": "2026-12-11T05:14:48.750Z",
+      "checkedAt": "2026-12-12T05:02:30.270Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1693,7 +1693,7 @@
     {
       "company": "Anduril",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:13:20.657Z",
+      "checkedAt": "2026-12-12T05:00:57.740Z",
       "status": "ok",
       "count": 3,
       "detail": "Complete feed parsed."
@@ -1701,7 +1701,7 @@
     {
       "company": "Apple",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1709,7 +1709,7 @@
     {
       "company": "Applied Materials",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:19:02.544Z",
+      "checkedAt": "2026-12-12T05:06:41.321Z",
       "status": "partial",
       "count": 3,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1717,7 +1717,7 @@
     {
       "company": "Archer Aviation",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:16:47.308Z",
+      "checkedAt": "2026-12-12T05:04:27.427Z",
       "status": "ok",
       "count": 0,
       "detail": "Complete feed parsed."
@@ -1725,7 +1725,7 @@
     {
       "company": "ASML",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1733,7 +1733,7 @@
     {
       "company": "Atlas Copco",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1741,7 +1741,7 @@
     {
       "company": "BAE Systems",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -1749,7 +1749,7 @@
     {
       "company": "Bell Flight",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1757,7 +1757,7 @@
     {
       "company": "Blue Origin",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:16:22.807Z",
+      "checkedAt": "2026-12-12T05:04:08.148Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1765,7 +1765,7 @@
     {
       "company": "BMW",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1773,7 +1773,7 @@
     {
       "company": "Boeing",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:14:50.235Z",
+      "checkedAt": "2026-12-12T05:02:31.835Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1781,7 +1781,7 @@
     {
       "company": "Boom Supersonic",
       "source": "Rippling",
-      "checkedAt": "2026-12-11T05:16:42.809Z",
+      "checkedAt": "2026-12-12T05:04:24.373Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1789,7 +1789,7 @@
     {
       "company": "Bosch",
       "source": "SmartRecruiters",
-      "checkedAt": "2026-12-11T05:13:44.544Z",
+      "checkedAt": "2026-12-12T05:01:22.934Z",
       "status": "ok",
       "count": 1,
       "detail": "Complete feed parsed."
@@ -1797,7 +1797,7 @@
     {
       "company": "Boston Dynamics",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:16:53.349Z",
+      "checkedAt": "2026-12-12T05:04:33.329Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1805,7 +1805,7 @@
     {
       "company": "Boston Scientific",
       "source": "SuccessFactors",
-      "checkedAt": "2026-12-11T05:16:28.420Z",
+      "checkedAt": "2026-12-12T05:04:13.462Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1813,7 +1813,7 @@
     {
       "company": "Carrier",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1821,7 +1821,7 @@
     {
       "company": "Caterpillar",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:16:09.272Z",
+      "checkedAt": "2026-12-12T05:03:45.951Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1829,7 +1829,7 @@
     {
       "company": "CNH Industrial",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1837,7 +1837,7 @@
     {
       "company": "Collins Aerospace",
       "source": "Shared employer board",
-      "checkedAt": "2026-12-11T05:14:47.623Z",
+      "checkedAt": "2026-12-12T05:02:29.411Z",
       "status": "covered",
       "count": 0,
       "detail": "Tracked under RTX (partial); shared results are not duplicated or relabeled as this subsidiary."
@@ -1845,7 +1845,7 @@
     {
       "company": "Cummins",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:15:19.581Z",
+      "checkedAt": "2026-12-12T05:02:56.338Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -1853,7 +1853,7 @@
     {
       "company": "Danaher",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.027Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1861,7 +1861,7 @@
     {
       "company": "Dyson",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1869,7 +1869,7 @@
     {
       "company": "Eaton",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -1877,7 +1877,7 @@
     {
       "company": "Edwards Lifesciences",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:17:54.697Z",
+      "checkedAt": "2026-12-12T05:06:21.820Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1885,7 +1885,7 @@
     {
       "company": "Emerson",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1893,7 +1893,7 @@
     {
       "company": "Etched",
       "source": "Ashby",
-      "checkedAt": "2026-12-11T05:18:39.862Z",
+      "checkedAt": "2026-12-12T05:06:54.687Z",
       "status": "ok",
       "count": 1,
       "detail": "Complete feed parsed."
@@ -1901,7 +1901,7 @@
     {
       "company": "Figure AI",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1909,7 +1909,7 @@
     {
       "company": "Ford",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:15:55.388Z",
+      "checkedAt": "2026-12-12T05:03:32.704Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -1917,7 +1917,7 @@
     {
       "company": "Ford",
       "source": "Lever",
-      "checkedAt": "2026-12-11T05:15:55.614Z",
+      "checkedAt": "2026-12-12T05:03:32.995Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -1925,7 +1925,7 @@
     {
       "company": "Garmin",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.027Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1933,7 +1933,7 @@
     {
       "company": "GE Aerospace",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:15:18.994Z",
+      "checkedAt": "2026-12-12T05:02:55.512Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1941,7 +1941,7 @@
     {
       "company": "General Matter",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:18:39.366Z",
+      "checkedAt": "2026-12-12T05:06:54.450Z",
       "status": "ok",
       "count": 1,
       "detail": "Complete feed parsed."
@@ -1949,7 +1949,7 @@
     {
       "company": "General Motors",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:16:39.935Z",
+      "checkedAt": "2026-12-12T05:04:21.621Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -1957,7 +1957,7 @@
     {
       "company": "GlobalFoundries",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1965,7 +1965,7 @@
     {
       "company": "Google",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.027Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1973,7 +1973,7 @@
     {
       "company": "Hermeus",
       "source": "Lever",
-      "checkedAt": "2026-12-11T05:16:42.293Z",
+      "checkedAt": "2026-12-12T05:04:23.737Z",
       "status": "ok",
       "count": 4,
       "detail": "Complete feed parsed."
@@ -1981,7 +1981,7 @@
     {
       "company": "Honda",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -1989,7 +1989,7 @@
     {
       "company": "Honeywell",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:15:19.330Z",
+      "checkedAt": "2026-12-12T05:02:55.773Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -1997,7 +1997,7 @@
     {
       "company": "Honeywell Aerospace",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:16:40.242Z",
+      "checkedAt": "2026-12-12T05:04:21.921Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -2005,7 +2005,7 @@
     {
       "company": "Hyundai",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2013,7 +2013,7 @@
     {
       "company": "IMEG",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:18:39.107Z",
+      "checkedAt": "2026-12-12T05:06:53.759Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2021,7 +2021,7 @@
     {
       "company": "Intel",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:14:56.086Z",
+      "checkedAt": "2026-12-12T05:02:31.407Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2029,7 +2029,7 @@
     {
       "company": "Intrinsic",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2037,7 +2037,7 @@
     {
       "company": "Intuitive Surgical",
       "source": "SmartRecruiters",
-      "checkedAt": "2026-12-11T05:17:59.152Z",
+      "checkedAt": "2026-12-12T05:06:26.054Z",
       "status": "ok",
       "count": 3,
       "detail": "Complete feed parsed."
@@ -2045,7 +2045,7 @@
     {
       "company": "J&J",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2053,7 +2053,7 @@
     {
       "company": "Joby Aviation",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2061,7 +2061,7 @@
     {
       "company": "John Deere",
       "source": "SuccessFactors",
-      "checkedAt": "2026-12-11T05:13:18.537Z",
+      "checkedAt": "2026-12-12T05:00:55.408Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2069,7 +2069,7 @@
     {
       "company": "Johnson Controls",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2077,7 +2077,7 @@
     {
       "company": "KLA",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2085,7 +2085,7 @@
     {
       "company": "Komatsu",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2093,7 +2093,7 @@
     {
       "company": "L3Harris",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2101,7 +2101,7 @@
     {
       "company": "Lam Research",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:16:40.148Z",
+      "checkedAt": "2026-12-12T05:04:21.670Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -2109,7 +2109,7 @@
     {
       "company": "Lockheed Martin",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:14:50.473Z",
+      "checkedAt": "2026-12-12T05:02:31.836Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -2117,7 +2117,7 @@
     {
       "company": "Lucid",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:16:09.719Z",
+      "checkedAt": "2026-12-12T05:03:46.351Z",
       "status": "ok",
       "count": 0,
       "detail": "Complete feed parsed."
@@ -2125,7 +2125,7 @@
     {
       "company": "Medtronic",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:17:35.637Z",
+      "checkedAt": "2026-12-12T05:05:04.753Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2133,7 +2133,7 @@
     {
       "company": "Mercedes-Benz",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2141,7 +2141,7 @@
     {
       "company": "Meta",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.027Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2149,7 +2149,7 @@
     {
       "company": "Micron",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2157,7 +2157,7 @@
     {
       "company": "Moog",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -2165,7 +2165,7 @@
     {
       "company": "Northrop Grumman",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2173,7 +2173,7 @@
     {
       "company": "NVIDIA",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:15:55.346Z",
+      "checkedAt": "2026-12-12T05:03:32.677Z",
       "status": "partial",
       "count": 3,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2181,7 +2181,7 @@
     {
       "company": "Overview Energy",
       "source": "Ashby",
-      "checkedAt": "2026-12-11T05:18:40.030Z",
+      "checkedAt": "2026-12-12T05:06:54.891Z",
       "status": "ok",
       "count": 0,
       "detail": "Complete feed parsed."
@@ -2189,7 +2189,7 @@
     {
       "company": "Parker Hannifin",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -2197,7 +2197,7 @@
     {
       "company": "Polaris",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2205,7 +2205,7 @@
     {
       "company": "Pratt & Whitney",
       "source": "Shared employer board",
-      "checkedAt": "2026-12-11T05:14:47.623Z",
+      "checkedAt": "2026-12-12T05:02:29.411Z",
       "status": "covered",
       "count": 0,
       "detail": "Tracked under RTX (partial); shared results are not duplicated or relabeled as this subsidiary."
@@ -2213,7 +2213,7 @@
     {
       "company": "Qualcomm",
       "source": "Lever",
-      "checkedAt": "2026-12-11T05:14:49.082Z",
+      "checkedAt": "2026-12-12T05:02:30.856Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 404; previous listings retained."
@@ -2221,7 +2221,7 @@
     {
       "company": "Raytheon",
       "source": "Shared employer board",
-      "checkedAt": "2026-12-11T05:14:47.623Z",
+      "checkedAt": "2026-12-12T05:02:29.411Z",
       "status": "covered",
       "count": 0,
       "detail": "Tracked under RTX (partial); shared results are not duplicated or relabeled as this subsidiary."
@@ -2229,7 +2229,7 @@
     {
       "company": "Relativity Space",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2237,7 +2237,7 @@
     {
       "company": "Rivian",
       "source": "Rivian Careers API",
-      "checkedAt": "2026-12-11T05:13:10.351Z",
+      "checkedAt": "2026-12-12T05:00:49.040Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2245,7 +2245,7 @@
     {
       "company": "Rocket Lab",
       "source": "Greenhouse",
-      "checkedAt": "2026-12-11T05:16:47.135Z",
+      "checkedAt": "2026-12-12T05:04:27.213Z",
       "status": "ok",
       "count": 5,
       "detail": "Complete feed parsed."
@@ -2253,7 +2253,7 @@
     {
       "company": "Rockwell Automation",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2261,7 +2261,7 @@
     {
       "company": "Rolls Royce",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -2269,7 +2269,7 @@
     {
       "company": "RTX",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:14:47.623Z",
+      "checkedAt": "2026-12-12T05:02:29.411Z",
       "status": "partial",
       "count": 1,
       "detail": "Workday pagination stopped early or reached its cap; earlier pages retained."
@@ -2277,7 +2277,7 @@
     {
       "company": "Safran",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2285,7 +2285,7 @@
     {
       "company": "Schneider Electric",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -2293,7 +2293,7 @@
     {
       "company": "Siemens",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2301,7 +2301,7 @@
     {
       "company": "Skydio",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2309,7 +2309,7 @@
     {
       "company": "SpaceX",
       "source": "SpaceX Jobs JSON",
-      "checkedAt": "2026-12-11T05:13:12.962Z",
+      "checkedAt": "2026-12-12T05:00:51.563Z",
       "status": "failed",
       "count": 0,
       "detail": "Network, timeout, or response decoding failure; previous listings retained."
@@ -2317,7 +2317,7 @@
     {
       "company": "Spirit AeroSystems",
       "source": "iCIMS",
-      "checkedAt": "2026-12-11T05:16:46.166Z",
+      "checkedAt": "2026-12-12T05:04:26.692Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2325,15 +2325,15 @@
     {
       "company": "Stryker",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:17:13.561Z",
+      "checkedAt": "2026-12-12T05:06:00.354Z",
       "status": "partial",
       "count": 0,
-      "detail": "Workday response failed validation; any earlier pages retained."
+      "detail": "Best-effort source; absence does not establish closure."
     },
     {
       "company": "Tesla",
       "source": "Tesla Careers",
-      "checkedAt": "2026-12-11T05:13:09.330Z",
+      "checkedAt": "2026-12-12T05:00:48.268Z",
       "status": "failed",
       "count": 0,
       "detail": "HTTP 403; previous listings retained."
@@ -2341,7 +2341,7 @@
     {
       "company": "Textron",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2349,7 +2349,7 @@
     {
       "company": "Tokyo Electron",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2357,7 +2357,7 @@
     {
       "company": "Toyota",
       "source": "Workday",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Legacy tenant guess; needs a verified host and external career-site name."
@@ -2365,7 +2365,7 @@
     {
       "company": "Trane Technologies",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2373,7 +2373,7 @@
     {
       "company": "TSMC",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2381,7 +2381,7 @@
     {
       "company": "Virgin Galactic",
       "source": "SuccessFactors",
-      "checkedAt": "2026-12-11T05:16:45.377Z",
+      "checkedAt": "2026-12-12T05:04:25.963Z",
       "status": "partial",
       "count": 0,
       "detail": "Best-effort source; absence does not establish closure."
@@ -2389,7 +2389,7 @@
     {
       "company": "Volvo",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2397,7 +2397,7 @@
     {
       "company": "Whirlpool",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2405,7 +2405,7 @@
     {
       "company": "Zimmer Biomet",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
@@ -2413,7 +2413,7 @@
     {
       "company": "Zipline",
       "source": "None",
-      "checkedAt": "2026-12-11T05:13:09.026Z",
+      "checkedAt": "2026-12-12T05:00:47.932Z",
       "status": "unconfigured",
       "count": 0,
       "detail": "Target company; no scraper configured."
